@@ -13,6 +13,8 @@ LOGGER = logging.getLogger("fix-flow-v2-fixture")
 
 def unit_price(total: int, quantity: int) -> int:
     """Return the integer unit price for a completed order."""
+    if quantity == 0:
+        return 0
     return total // quantity
 
 
